@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="logo.svg" alt="Infinite Device Labs" width="80" height="80">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="logo-dark.svg">
+    <img src="logo-light.svg" alt="Infinite Device Labs" width="96" height="96">
+  </picture>
 </p>
 
 <h1 align="center">Infinite Device Labs</h1>
